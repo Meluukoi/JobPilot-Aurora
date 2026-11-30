@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from scorer import score_job
 
-profile=json.loads((Path(__file__).parent/'profile.json').read_text(encoding='utf-8'))
+profile=json.loads((Path(__file__).parent/'tests'/'fixtures'/'profile.json').read_text(encoding='utf-8'))
 
 def check(label, title, location, desc, cond):
     result=score_job({'title':title,'location':location,'description':desc},profile)

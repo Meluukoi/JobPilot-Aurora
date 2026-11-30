@@ -6,8 +6,9 @@ from scorer import score_job
 import json
 from pathlib import Path
 
-CANDIDATE=json.loads((Path(__file__).parent/'candidate_profile.json').read_text())
-PROFILE=json.loads((Path(__file__).parent/'profile.json').read_text())
+FIXTURES = Path(__file__).parent / 'tests' / 'fixtures'
+CANDIDATE=json.loads((FIXTURES / 'candidate_profile.json').read_text(encoding='utf-8'))
+PROFILE=json.loads((FIXTURES / 'profile.json').read_text(encoding='utf-8'))
 PROFILE['candidate_profile']=CANDIDATE
 PROFILE['citizenship_status']='us_citizen'
 
