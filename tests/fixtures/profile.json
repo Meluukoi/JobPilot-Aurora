@@ -1,1 +1,18 @@
-
+{
+  "target_role_families": {
+    "IT Support": ["it support", "help desk", "technical support"],
+    "Customer/Client Support": ["customer support", "client support"],
+    "Sales / Business Development": ["sales development representative", "business development representative"]
+  },
+  "skills": ["troubleshooting", "customer service", "ticketing"],
+  "home_country": "United States",
+  "home_state": "CA",
+  "preferred_locations": ["San Diego, CA", "Remote - United States"],
+  "exclude_title_terms": ["director", "principal"],
+  "soft_penalty_title_terms": ["lead"],
+  "max_experience_years": 3,
+  "degree_status": "no_bachelors",
+  "citizenship_status": "unknown",
+  "domain_penalty_terms": ["licensed physician"],
+  "advanced_specialty_terms": ["architect"]
+}
