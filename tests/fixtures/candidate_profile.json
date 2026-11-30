@@ -1,0 +1,12 @@
+{
+  "status": "unapproved_public_test_fixture",
+  "purpose": "Fictional test fixture; not an applicant or eligibility assertion.",
+  "candidate": "Fixture Candidate",
+  "professional_experience": [],
+  "education": {"highest_completed_degree_verified": null},
+  "preferences": {
+    "citizenship": false,
+    "us_work_authorized": false,
+    "relocation": {"minimum_annual_salary_usd": 75000}
+  }
+}
